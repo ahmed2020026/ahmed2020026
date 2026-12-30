@@ -1,84 +1,34 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:61dafb&height=220&section=header&text=Ahmed%20Samir&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+ 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Ahmed%20Samir&fontSize=55&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Front-End+Developer;React.js+%7C+TypeScript;I+turn+ideas+into+clean+UIs" />
 </p>
-
-<h2 align="center">Front-End Developer | React.js | TypeScript | Modern Web Apps 🚀</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=React+Developer;TypeScript+Specialist;E-Commerce+%26+Dashboards;High+Performance+Web+Apps;Clean+UI+%26+UX&center=true&width=650&height=45">
-</p>
-
----
-
+ 
 ## 👨‍💻 About Me
-
-- ⚡ Front-End Developer specialized in **React.js & TypeScript**
-- 🧠 Strong in **JavaScript (ES6+), TailwindCSS, Bootstrap**
-- 🛒 Built **E-commerce platforms & Admin Dashboards**
-- 🔗 Experienced in integrating **RESTful APIs**
-- 🛠 Back-End experience with **PHP, SQL, and MySQL**
-- 🗄 Working with **databases, authentication & data flow**
-- 📊 Focused on **Performance, SEO & Accessibility**
-- 🌍 Using **Git, GitHub & Vercel** in real projects
-- 🎯 Goal: Become a **Professional Full-Stack Web Developer**
-
----
-
-## 🧠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,ts,react,bootstrap,tailwind,php,mysql,git,github,vercel,figma" />
-</p>
-
-<p align="center">
-  <b>OOP • Data Structures • SQL</b>
-</p>
-
----
-
+- 💼 Freelance Front-End Developer
+- 🎓 B.Eng. in Communications & Computer Engineering
+- 👨‍🏫 Programming instructor with eyouth (DECI 2026)
+- 🔭 Open to Junior Front-End roles
+ 
 ## 🚀 Featured Projects
-
-### 🛒 Quick Cart – E-Commerce  
-**React • TypeScript • TailwindCSS • APIs**  
-Dynamic product pages, fully responsive design, and real-time API integration for live product updates. Optimized for performance and smooth user experience.  
-🔗 **Live:** https://quick-cart-flame-mu.vercel.app/
-
----
-
-### 📊 G-Store Admin Dashboard  
-**React • TailwindCSS • Redux Toolkit • REST APIs**  
-Admin panel to manage users, products, orders, and reviews with full CRUD operations.  
-Performance 92% | Accessibility 96% | Best Practices 100%  
-🔗 **Live:** https://g-store-dashboard.vercel.app/
-
----
-
-### 🎓 Educational Platform – Graduation Project  
-**HTML • CSS • JavaScript • TailwindCSS**  
-Built the full front-end of an educational platform including Home, Courses, Course Details, and Authentication pages — fully responsive and API-ready.  
-🔗 **Live:** https://embedskill.tryasp.net/
-
----
-
-## 🌍 Connect With Me
-
+ 
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| 🛒 **Quick Cart** | E-commerce platform with product catalog and shopping cart | React, TypeScript, Tailwind CSS, Headless UI | [Live](https://quick-cart-flame-mu.vercel.app/) · [Code](https://github.com/ahmed2020026/QuickCart) |
+| 📊 **G-Store Dashboard** | Admin dashboard for users, products, orders and reviews | React, Redux Toolkit, Tailwind CSS | [Live](https://g-store-dashboard.vercel.app/) · [Code](https://github.com/ahmed2020026/Dashboard) |
+| 🏥 **Prescripto** | Hospital system with patient and admin interfaces | React, TypeScript, Tailwind CSS, Material UI | [Live](https://hospital-one-tau.vercel.app/) · [Code](https://github.com/ahmed2020026/hospital) |
+ 
+## 🛠️ Tech Stack
 <p align="center">
-  <a href="https://www.linkedin.com/in/a7med-samir">
-    <img src="https://img.shields.io/badge/-LinkedIn-gray?style=for-the-badge&logo=linkedin&logoOnly=true"/>
-  </a>
-  <a href="https://a7med-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/-Portfolio-black?style=for-the-badge&logo=vercel&logoOnly=true"/>
-  </a>
-  <a href="https://www.facebook.com/share/16fc5S2dPs/">
-    <img src="https://img.shields.io/badge/-Facebook-blue?style=for-the-badge&logo=facebook&logoOnly=true"/>
-  </a>
-  <a href="mailto:ahmedsamirhad17@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-red?style=for-the-badge&logo=gmail&logoOnly=true"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap,materialui,nodejs,express,mongodb,php,mysql,git,github,vercel,vscode&perline=9" />
 </p>
-
----
-
+ 
+## 📫 Let's Connect
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
+  <a href="https://a7med-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/a7med-samir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="mailto:ahmedsamirhad17@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:61dafb,50:2c5364,100:0f2027&height=120&section=footer" />
+ 
