@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="assets/header-wave.svg" width="100%" alt="Header waves"/>
+  <img src="assets/footer-wave.svg" width="100%" alt="Header waves"/>
 
   # 👋 Hi, I'm Ahmed Samir Mustafa
 
@@ -190,5 +190,5 @@ I'm always interested in connecting with developers, collaborating on projects, 
 </div>
 
 <div align="center">
-  <img src="assets/footer-wave.svg" width="100%" alt="Footer waves"/>
+  <img src="assets/header-wave.svg" width="100%" alt="Footer waves"/>
 </div>
