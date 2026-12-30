@@ -4,10 +4,22 @@
 Front-End Developer from Egypt, building web apps with React and TypeScript.
 Open to Junior Front-End roles.
 
-## 📂 Repositories
-- 🛒 [Quick Cart](https://github.com/ahmed2020026/QuickCart) · [Live](https://quick-cart-flame-mu.vercel.app/)
-- 📊 [G-Store Dashboard](https://github.com/ahmed2020026/Dashboard) · [Live](https://g-store-dashboard.vercel.app/)
-- 🏥 [Prescripto](https://github.com/ahmed2020026/hospital) · [Live](https://hospital-one-tau.vercel.app/)
+## ✨ Projects
+
+### 🛒 Quick Cart
+E-commerce platform with a dynamic product catalog and shopping cart.<br>
+**Skills:** `React` `TypeScript` `Tailwind CSS` `Headless UI` `REST API`<br>
+🔗 [Live Demo](https://quick-cart-flame-mu.vercel.app/) · [Code](https://github.com/ahmed2020026/QuickCart)
+
+### 📊 G-Store Dashboard
+Admin dashboard to manage users, products, orders and reviews with full CRUD.<br>
+**Skills:** `React` `Redux Toolkit` `Tailwind CSS` `REST API`<br>
+🔗 [Live Demo](https://g-store-dashboard.vercel.app/) · [Code](https://github.com/ahmed2020026/Dashboard)
+
+### 🏥 Prescripto
+Hospital management system with patient and admin interfaces and appointment scheduling.<br>
+**Skills:** `React` `TypeScript` `Tailwind CSS` `Material UI`<br>
+🔗 [Live Demo](https://hospital-one-tau.vercel.app/) · [Code](https://github.com/ahmed2020026/hospital)
 
 ## ⚡ Skills
 
