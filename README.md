@@ -4,6 +4,11 @@
 Front-End Developer from Egypt, building web apps with React and TypeScript.
 Open to Junior Front-End roles.
 
+## 📂 Repositories
+- 🛒 [Quick Cart](https://github.com/ahmed2020026/QuickCart) · [Live](https://quick-cart-flame-mu.vercel.app/)
+- 📊 [G-Store Dashboard](https://github.com/ahmed2020026/Dashboard) · [Live](https://g-store-dashboard.vercel.app/)
+- 🏥 [Prescripto](https://github.com/ahmed2020026/hospital) · [Live](https://hospital-one-tau.vercel.app/)
+
 ## ⚡ Skills
 
 **🎨 Front-End**<br>
