@@ -1,29 +1,22 @@
 
 <div align="center">
+  <img src="assets/header-wave.svg" width="100%" alt="Header waves"/>
 
-# AHMED SAMIR MUSTAFA
+  # 👋 Hi, I'm Ahmed Samir Mustafa
 
-### Front-End Developer | React.js
+  ### Front-End Developer | React.js
 
-**Building modern, responsive & user-friendly web applications.**
+  **Building modern, responsive & user-friendly web applications.**
 
-<br/>
+  <br/>
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-<br/><br/>
+  <br/>
 
-![](https://img.shields.io/badge/Focus-Front--End_Development-38BDF8?style=flat-square)
-![](https://img.shields.io/badge/Main_Stack-React.js-61DAFB?style=flat-square)
-![](https://img.shields.io/badge/Learning-Next.js-FFFFFF?style=flat-square)
+  `React.js` · `JavaScript` · `TypeScript` · `Next.js`
 
 </div>
 
@@ -43,35 +36,48 @@ I enjoy transforming ideas into clean, responsive, and user-friendly web applica
 - 🌱 Always learning and improving my technical skills.
 - 🤝 Open to collaboration and new opportunities.
 
-**My Goal:** Building high-quality applications and growing as a professional Software Developer.
+**My Goal:** Building high-quality web applications and growing as a professional Software Developer.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-<div align="center">
+### 🎨 Front-End Development
 
-### Front-End Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
+### ⚙️ State Management & API
 
-### State Management & API
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=redux,postman" />
+### 🖥️ Back-End Development
 
-### Back-End Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+### 🗄️ Databases
 
-### Databases & ORM
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,prisma" />
+### 🔧 Development Tools
 
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
-
-</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
@@ -87,7 +93,7 @@ I enjoy transforming ideas into clean, responsive, and user-friendly web applica
 
 ### 📝 Next.js Blog
 
-- Full-stack blog application.
+- Full-stack blogging application.
 - Posts and comments management.
 - Authentication and database integration.
 
@@ -103,9 +109,7 @@ I enjoy transforming ideas into clean, responsive, and user-friendly web applica
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![Repositories](https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME?tab=repositories)
 
 </div>
 
@@ -155,13 +159,9 @@ I enjoy transforming ideas into clean, responsive, and user-friendly web applica
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![Repositories](https://img.shields.io/badge/My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME?tab=repositories)
 
-<a href="https://github.com/YOUR_USERNAME?tab=overview">
-  <img src="https://img.shields.io/badge/View_Contributions-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![Contributions](https://img.shields.io/badge/My_Contributions-238636?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME?tab=overview)
 
 </div>
 
@@ -175,22 +175,20 @@ I'm always interested in connecting with developers, collaborating on projects, 
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
 
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
 
-<br/><br/>
+<br/>
 
 ### 💙 Thanks for visiting my profile!
 
 *Great things are built one line of code at a time.*
 
+</div>
+
+<div align="center">
+  <img src="assets/footer-wave.svg" width="100%" alt="Footer waves"/>
 </div>
