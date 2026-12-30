@@ -1,22 +1,29 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Ahmed Samir Mustafa
+# AHMED SAMIR MUSTAFA
 
 ### Front-End Developer | React.js
 
-**Building modern, responsive, and user-friendly web applications.**
+**Building modern, responsive & user-friendly web applications.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=React.js+Developer;Front-End+Developer;JavaScript+%7C+TypeScript;Always+Learning+New+Things" />
+<br/>
 
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+![](https://img.shields.io/badge/Focus-Front--End_Development-38BDF8?style=flat-square)
+![](https://img.shields.io/badge/Main_Stack-React.js-61DAFB?style=flat-square)
+![](https://img.shields.io/badge/Learning-Next.js-FFFFFF?style=flat-square)
 
 </div>
 
@@ -24,18 +31,23 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm Ahmed Samir, a passionate Front-End Developer focused on building modern web applications using React.js.
+Hi! I'm Ahmed Samir, a passionate Front-End Developer specializing in React.js and modern web technologies.
 
-- 💻 Specialized in React.js and modern Front-End development.
-- ⚛️ Experienced with JavaScript, TypeScript, and React ecosystem.
-- 🎨 Passionate about creating responsive and clean UI designs.
-- 🔗 Experienced in REST API integration and state management.
-- 🌱 Currently improving my Next.js and Backend development skills.
+I enjoy transforming ideas into clean, responsive, and user-friendly web applications.
+
+- ⚛️ Building modern applications using React.js and Next.js.
+- 🎨 Creating responsive interfaces with Tailwind CSS and Bootstrap.
+- 🔗 Integrating REST APIs and managing application state.
+- 🧩 Developing reusable components and clean frontend architecture.
+- 🗄️ Exploring backend development and database technologies.
+- 🌱 Always learning and improving my technical skills.
 - 🤝 Open to collaboration and new opportunities.
+
+**My Goal:** Building high-quality applications and growing as a professional Software Developer.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 <div align="center">
 
@@ -43,13 +55,21 @@ Hi! I'm Ahmed Samir, a passionate Front-End Developer focused on building modern
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
 
-### State Management & Tools
+### State Management & API
 
-<img src="https://skillicons.dev/icons?i=redux,git,github,vscode,postman,npm" />
+<img src="https://skillicons.dev/icons?i=redux,postman" />
 
-### Back-End & Databases
+### Back-End Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,mysql,mongodb,postgres,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+
+### Databases & ORM
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,prisma" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
 
 </div>
 
@@ -57,72 +77,120 @@ Hi! I'm Ahmed Samir, a passionate Front-End Developer focused on building modern
 
 ## 🚀 Featured Projects
 
+### 🛒 E-Commerce Application
+
+- Building an online shopping experience.
+- Product management and API integration.
+- Authentication and user management.
+
+**Technologies:** React.js, Redux Toolkit, REST API.
+
+### 📝 Next.js Blog
+
+- Full-stack blog application.
+- Posts and comments management.
+- Authentication and database integration.
+
+**Technologies:** Next.js, TypeScript, Prisma, PostgreSQL.
+
+### 💼 Job Finder
+
+- Responsive job search interface.
+- Modern UI and reusable components.
+- Interactive application experience.
+
+**Technologies:** React.js, Tailwind CSS, JavaScript.
+
 <div align="center">
 
-### 💼 My Projects
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/Explore_My_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-<p>Check out my repositories to explore my work and projects.</p>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 💼 Experience & Training
+
+### Front-End Developer
+**Freelance | Jul 2025 – Present**
+
+- Developing responsive web applications.
+- Building reusable React components.
+- Integrating APIs and managing application state.
+
+### Back-End Developer Intern
+**SEF | 2026**
+
+- Working with Node.js and Express.
+- Developing authentication and user management.
+- Working with MongoDB and backend APIs.
+
+### Front-End Developer Intern
+**Codveda | 2026**
+
+- Completing practical frontend development tasks.
+- Improving problem-solving and development skills.
+
+### Programming Instructor
+**Eyouth | 2026**
+
+- Teaching programming fundamentals.
+- Guiding students through practical projects.
+
+---
+
+## 📚 Currently Learning
+
+- Next.js and advanced React patterns.
+- PostgreSQL and Prisma ORM.
+- Backend authentication and authorization.
+- Building scalable full-stack applications.
+- Improving software architecture and clean code.
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" />
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME?tab=overview">
+  <img src="https://img.shields.io/badge/View_Contributions-238636?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with developers, collaborating on projects, and exploring new opportunities.
 
 <br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=tokyonight" />
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=tokyonight" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img width="95%" src="https://ghchart.rshah.org/38bdf8/YOUR_USERNAME" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### 💙 Thanks for visiting my profile!
 
-**"Great things are built one line of code at a time."**
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=38BDF8&style=flat" />
+*Great things are built one line of code at a time.*
 
 </div>
