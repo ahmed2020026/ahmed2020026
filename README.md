@@ -1,14 +1,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:7C3AED,100:EC4899&height=250&text=AHMED%20SAMIR&fontSize=65&fontColor=ffffff&desc=Front-End%20Developer&descSize=22&descAlignY=72&animation=twinkling" />
 
-```js
-const ahmed = {
-  role: "Front-End Developer",
-  location: "Egypt",
-  stack: ["React", "TypeScript", "Redux Toolkit", "Tailwind CSS"],
-  alsoKnows: ["Node.js", "Express", "MongoDB", "PHP"],
-  openToWork: true
-};
-```
+## 👨‍💻 About Me
+Front-End Developer from Egypt, building web apps with React and TypeScript.
+Open to Junior Front-End roles.
 
 ## ✨ Projects
 <table>
